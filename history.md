@@ -393,3 +393,14 @@
 
 * plugins.xml 파일이 dist 및 public 폴더에 복사되었음
 
+## 2026-12-04
+
+* 11.journal_review/02.JKILA_tls_wood_leaf_separation 파일의 핸드오프 문구를 2차 심사용으로 정정했습니다.
+* 11.journal_review/02.JKILA_tls_wood_leaf_separation 제출본을 사용자 최종 편집본으로 갱신했습니다.
+* changelog.astro 파일에 UPWISE Chat for QGIS 릴리스 노트를 추가했습니다.
+* changelog.astro 파일의 기본 레이아웃 및 메타 정보를 설정했습니다.
+* astro.config.mjs 파일의 sitemap 설정을 업데이트했습니다.
+* 빌드 과정을 통해 54개의 페이지를 생성하고 sitemap-index.xml 파일을 생성했습니다.
+* plugins.xml 파일과 upwise_chat_for_qgis.0.8.0.zip 파일의 해시 값을 확인했습니다.
+* changelog.astro 파일의 currentVersion을 "0.6.2"로 업데이트했습니다.
+
