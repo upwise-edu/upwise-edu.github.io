@@ -150,6 +150,7 @@
     "title": "Teaching Experience",
     "intro": "A record of university courses, workshops, special lectures, and custom training delivered for schools, public institutions, and companies.",
     "items": [
+      { "date": "2026-11-25", "dateEnd": "2026-12-01", "organization": "KWWA",                     "title": "Water Environment Engineering Tool Master, Cohort 78",                    "audience": "University students",           "attendees": 10 },
       { "date": "2026-10-15", "dateEnd": "2026-10-16", "organization": "HBNU",                     "title": "QGIS Python Automation & Automated Data Model Analysis",                  "audience": "Urban Engineering undergraduates", "attendees": 30, "hours": 12 },
       { "date": "2026-10-12", "dateEnd": "2026-10-14", "organization": "Hyundai NGV",              "title": "AI-Powered Task Automation with QGIS MCP",                                "audience": "Hyundai Autoever staff",        "attendees": 15, "hours": 21 },
       { "date": "2026-09-10", "dateEnd": null,         "organization": "Gumi Urban Corp.",         "title": "Sewerage Design Standards Course",                                        "audience": "Sewage treatment staff",        "attendees": 12 },

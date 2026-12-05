@@ -166,6 +166,7 @@
     "title": "강의 경력",
     "intro": "학교·기관·기업을 대상으로 진행한 대학 정규 수업·워크숍·특강·맞춤형 강의 이력입니다.",
     "items": [
+      { "date": "2026-11-25", "dateEnd": "2026-12-01", "organization": "한국상하수도협회",                     "title": "78기 물환경 엔지니어링 TOOL 마스터 과정",                                   "audience": "대학생",                   "attendees": 10 },
       { "date": "2026-10-15", "dateEnd": "2026-10-16", "organization": "국립한밭대학교",                       "title": "QGIS Python 자동화와 데이터 모델 분석 자동화",                               "audience": "도시공학과 학부생",        "attendees": 30, "hours": 12 },
       { "date": "2026-10-12", "dateEnd": "2026-10-14", "organization": "현대NGV",                              "title": "AI를 활용한 QGIS MCP 활용 업무 자동화",                                      "audience": "현대오토에버 재직자",      "attendees": 15, "hours": 21 },
       { "date": "2026-09-10", "dateEnd": null,         "organization": "구미도시공사",                         "title": "하수도 설계기준 해설 과정",                                                  "audience": "하수처리업 재직자",        "attendees": 12 },
