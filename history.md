@@ -404,3 +404,14 @@
 * plugins.xml 파일과 upwise_chat_for_qgis.0.8.0.zip 파일의 해시 값을 확인했습니다.
 * changelog.astro 파일의 currentVersion을 "0.6.2"로 업데이트했습니다.
 
+## 2026-12-05
+
+- 한국상하수도협회 78기 특강 이력을 `site.json`에 추가했습니다.
+- 박사 CV에 한국상하수도협회 특강 이력을 추가했습니다.
+- `build_cv.py`를 수정하여 CV에 한국상하수도협회 특강 내용을 반영했습니다.
+- `site.en.json`에서 오프라인 강의 섹션을 업데이트했습니다.
+- `site.json` 파일의 `partnerCount` 및 `lectureCount` 관련 정보를 검토하고 수정했습니다.
+- `site.json` 및 `site.en.json` 파일에 대한 수정 내용을 커밋 메시지로 작성했습니다.
+- Astro 빌드 후 `dist` 폴더에 `sitemap-index.xml`이 생성되었음을 확인했습니다.
+- 빌드된 페이지 수와 `dist` 폴더 내 `index.html` 파일 존재 여부를 확인했습니다.
+
