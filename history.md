@@ -415,3 +415,7 @@
 - Astro 빌드 후 `dist` 폴더에 `sitemap-index.xml`이 생성되었음을 확인했습니다.
 - 빌드된 페이지 수와 `dist` 폴더 내 `index.html` 파일 존재 여부를 확인했습니다.
 
+## 2026-12-07
+
+* `103_verify_asset_roundtrip.py`, `17_verify_s8_packaging.py`, `36_verify_s10c_wiring.py`, `38_verify_s10d_release.py` 파일들을 추가하여 패키징 관련 검증 로직 구현
+
