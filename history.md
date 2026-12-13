@@ -419,3 +419,12 @@
 
 * `103_verify_asset_roundtrip.py`, `17_verify_s8_packaging.py`, `36_verify_s10c_wiring.py`, `38_verify_s10d_release.py` 파일들을 추가하여 패키징 관련 검증 로직 구현
 
+## 2026-12-13
+
+- UPWISE 상표 출원 준비를 위한 리서치 및 관련 자료 조사 시작
+- `_docs/trademark/1.trademark_filing_research_v1.md` 파일 생성하여 상표권 관련 리서치 내용 기록
+- `_docs/trademark/2.attorney_questions_v1.md` 파일 생성하여 변리사에게 문의할 내용 정리
+- `.gitignore` 설정 확인하여 `_docs` 폴더가 공개 저장소에서 제외되도록 조치
+- `21.user_action_checklist_v1.md` 파일 업데이트
+- UPWISE 상표 관련 작업을 위한 `_docs/trademark` 폴더 신규 생성 및 사용 방안 정의
+
