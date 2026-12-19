@@ -428,3 +428,9 @@
 - `21.user_action_checklist_v1.md` 파일 업데이트
 - UPWISE 상표 관련 작업을 위한 `_docs/trademark` 폴더 신규 생성 및 사용 방안 정의
 
+## 2026-12-19
+
+* UPWISE 브랜드 색상 조회를 위해 CSS, Astro, HTML 파일에서 관련 CSS 변수 값을 검색함
+* `history.md` 파일에 2026년 12월 12일부터 18일까지의 일일 작업 기록을 자동 업데이트함
+* `02.projects/28.upwise_qgis_products` 관련 사용자 결정을 반영하고, `allow-experimental` 출하 기본값을 False로 설정하는 등 기술적인 수정을 진행함
+
